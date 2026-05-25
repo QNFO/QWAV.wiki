@@ -15,7 +15,7 @@ Welcome to the QWAV program wiki. QWAV develops ultrametric (tree-based) archite
 | Area | Status |
 |:------|:------|
 | **Active Sprint** | 21 — GitHub Integration & Provenance |
-| **Published Papers** | 40+ on [Zenodo](https://zenodo.org/search?q=qwav) |
+| **Published Papers** | [45 papers](https://github.com/QNFO/QWAV/blob/main/papers/index.md) on GitHub + [Zenodo](https://zenodo.org/search?q=qwav) |
 | **Live Demos** | 5 interactive artifacts + K1 hub |
 | **Test Suite** | 102 tests (42 unittest + 60 pytest), all passing |
 | **GitHub Issues** | [9 open](https://github.com/QNFO/QWAV/issues), all labeled + milestoned |

@@ -1,5 +1,7 @@
 # Publications
 
+**Full catalog:** [45 papers on GitHub](https://github.com/QNFO/QWAV/blob/main/papers/index.md) — all publications are now hosted directly in the QWAV repository under `papers/`.
+
 Key QWAV publications with Zenodo DOIs. All are open access.
 
 ## Core Framework
