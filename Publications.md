@@ -1,6 +1,8 @@
 # Publications
 
-**Full catalog:** [45 papers on GitHub](https://github.com/QNFO/QWAV/blob/main/papers/index.md) — all publications are now hosted directly in the QWAV repository under `papers/`.
+**Legacy publications (45 papers):** [QNFO/.github archive](https://github.com/QNFO/.github/blob/master/releases/papers/index.md) — all Obsidian-era publications are permanently archived in the organization `.github` repository.
+
+**New publications** are stored in their native project repositories (e.g., QWAV papers in the [QWAV repo](https://github.com/QNFO/QWAV/tree/main/papers)).
 
 Key QWAV publications with Zenodo DOIs. All are open access.
 
