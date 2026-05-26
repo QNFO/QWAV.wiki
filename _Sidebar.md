@@ -13,6 +13,6 @@
 
 ---
 
-## Research Alliance
+## Industry Association
 [Manufacturing Blueprint](Manufacturing-Blueprint)
 [Tree Topology Specifications](Tree-Topology-Specifications)

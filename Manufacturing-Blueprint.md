@@ -1,8 +1,8 @@
 ﻿# QWAV Manufacturing & Commercial Viability Blueprint
 
-## The Research Alliance Model — Industry Standards & Syndicated Research for Ultrametric Quantum Computing
+## The Industry Association Model — Standards, Syndicated Research & Certification for Ultrametric Quantum Computing
 
-> **Status:** Canonical Wiki page | **Updated:** 2026-05-26 (Research Alliance reframe)
+> **Status:** Canonical Wiki page | **Updated:** 2026-05-26 (Industry Association reframe)
 > **Thesis:** The 40+ year quantum computing stalemate is a coordination failure, not just a physics problem. QWAV solves it not by competing with manufacturers but by convening them — setting open architecture standards, syndicating research, and certifying compliant implementations.
 
 ---
@@ -19,7 +19,7 @@ The Revolutionary Beginner's Guide (`QNFO/revolutionary-quantum-guide`, May 2026
 
 ### 0.2 The Thesis
 
-**QWAV is a Research Alliance — not a manufacturer, not an IP licensor, not a competitor to quantum hardware companies.** QWAV positions itself as the industry coordination body for ultrametric quantum computing architecture, analogous to:
+**QWAV is a Industry Association — not a manufacturer, not an IP licensor, not a competitor to quantum hardware companies.** QWAV positions itself as the industry coordination body for ultrametric quantum computing architecture, analogous to:
 
 | Standards Body | Domain | QWAV Analogy |
 |:---------------|:-------|:-------------|
@@ -37,7 +37,7 @@ QWAV does not need to build anything. QWAV needs to get the industry to agree on
 
 ## 1. LESSONS FROM THE REVOLUTIONARY QUANTUM GUIDE
 
-### 1.1 Why a Standards Alliance and Not a Startup
+### 1.1 Why a Standards ASSOCIATION and Not a Startup
 
 The RQG identifies the coordination failures plaguing quantum computing:
 
@@ -50,13 +50,13 @@ The RQG identifies the coordination failures plaguing quantum computing:
 
 ### 1.2 What Existing Players Need (and Why They'd Join)
 
-| Player | Current Pain | Alliance Value |
+| Player | Current Pain | ASSOCIATION Value |
 |:-------|:-------------|:---------------|
 | **IBM, Google** | Betting billions on surface codes → thermodynamic wall | Access to 75× better thresholds without abandoning superconducting investment |
 | **PASQAL, QuEra, Atom Computing** | Scaling neutral atoms → no differentiated QEC strategy | Tree topology is a software change on existing hardware — instant differentiation |
 | **IonQ, Quantinuum** | Highest gate fidelities → still bottlenecked by QEC overhead | Tree code reduces gate count 30×, making fidelity advantage go further |
 | **Intel, Diraq (silicon spin)** | CMOS-compatible but no QEC architecture that leverages it | Tree topology on CMOS is a mask change, not a process change — unique manufacturing advantage |
-| **TSMC, GlobalFoundries** | Quantum is a growth market but requires qubit IP they don't have | Alliance provides open architecture specs they can fab without IP entanglement |
+| **TSMC, GlobalFoundries** | Quantum is a growth market but requires qubit IP they don't have | ASSOCIATION provides open architecture specs they can fab without IP entanglement |
 | **Academic labs** | Can't afford dilution refrigerators, can't replicate big-tech results | 4K operation + open reference designs → quantum research democratized |
 
 ---
@@ -65,7 +65,7 @@ The RQG identifies the coordination failures plaguing quantum computing:
 
 ### 2.1 Five Adoption Pathways (Same Infrastructure, New Role)
 
-| Pathway | Platform | What Exists | Alliance Provides | Timeline | Fab? |
+| Pathway | Platform | What Exists | ASSOCIATION Provides | Timeline | Fab? |
 |:--------|:---------|:------------|:------------------|:---------|:-----|
 | A | Neutral Atom | PASQAL/QuEra cloud hardware | Tweezer coordinate standard for ternary tree | 3-6 mo | NO |
 | B | Superconducting | IBM Qiskit ecosystem | Heavy-hex → tree remap transpiler pass | 12-18 mo | LIMITED |
@@ -84,13 +84,13 @@ The tree topology works on all platforms. This is not a coincidence — it's a *
 
 ---
 
-## 3. THE RESEARCH ALLIANCE MODEL
+## 3. THE Industry Association MODEL
 
-### 3.1 Structure
+### 3.1 Association Structure
 
 ```
 ┌─────────────────────────────────────────────────────┐
-│           QWAV RESEARCH ALLIANCE (501c3)              │
+│           QWAV Industry Association (501c3)              │
 │  ┌──────────┐  ┌──────────┐  ┌──────────────────┐   │
 │  │ Standards │  │ Syndicated│  │  Certification   │   │
 │  │  Body     │  │ Research  │  │  Program          │   │
@@ -111,7 +111,7 @@ The tree topology works on all platforms. This is not a coincidence — it's a *
 | **Enterprise** | $50-250K | IBM, PASQAL, QuEra, Google, Intel | Above + voting rights on standards, sponsored research slots, early access to specs, working group chair eligibility |
 | **Foundry** | $100-500K | TSMC, GlobalFoundries, AIM Photonics, LioniX | Above + GDSII reference masks, MPW coordination, joint publications, foundry-specific standards working group |
 
-### 3.3 Revenue Model (Nonprofit — Mission Aligned)
+### 3.3 Revenue Model — Nonprofit, Mission-Aligned (Nonprofit — Mission Aligned)
 
 | Revenue Stream | Est. Annual | Description |
 |:---------------|:------------|:------------|
@@ -123,9 +123,9 @@ The tree topology works on all platforms. This is not a coincidence — it's a *
 | Grants (NSF, DOE, EU Quantum Flagship) | $100-500K | Public funding for open standards work |
 | **Total (Year 3-5 target)** | **$1.2-7.3M** | Self-sustaining at ~15-20 members |
 
-This is not a licensing revenue model. This is a coordination revenue model — typical for every standards body and industry alliance in existence.
+This is not a licensing revenue model. This is a coordination revenue model — typical for every standards body and industry ASSOCIATION in existence.
 
-### 3.4 IP Policy: Open Standards, Zero Royalties
+### 3.4 IP Policy: Open Standards, Zero Royalties: Open Standards, Zero Royalties
 
 - **RAND-Z:** Reasonable And Non-Discriminatory — Zero royalty. All QWAV-published reference architectures are free to implement.
 - **Defensive publication:** All specs published with DOIs before any member implements → establishes prior art, prevents patent trolling.
@@ -157,7 +157,7 @@ LAYER 3: APPLICATION — Quantum algorithms, cloud access
   QWAV: Certification mark + transpiler compatibility standard
 
 LAYER 2: ARCHITECTURE — Tree topology, error correction (QWAV LAYER)
-  Defined by: QWAV Research Alliance (open standard)
+  Defined by: QWAV Industry Association (open standard)
   QWAV: Reference architecture, validation protocol, certification
 
 LAYER 1: FABRICATION — Qubits, cryogenics, control
@@ -178,7 +178,7 @@ LAYER 1: FABRICATION — Qubits, cryogenics, control
 
 ---
 
-## 5. COMPETITIVE POSITIONING — ALLIANCE, NOT COMPETITOR
+## 5. COMPETITIVE POSITIONING — ASSOCIATION, NOT COMPETITOR
 
 ### 5.1 What QWAV Does NOT Do
 
@@ -202,7 +202,7 @@ LAYER 1: FABRICATION — Qubits, cryogenics, control
 
 Every quantum hardware company currently spends millions independently validating their error correction approach. Surface codes, bosonic codes, color codes — each company runs their own simulations, builds their own decoders, and publishes their own benchmarks. This is massively duplicative.
 
-The QWAV Alliance offers:
+The QWAV ASSOCIATION offers:
 1. **Shared validation infrastructure** — one test suite, run by all members, benchmarking all platforms against a common standard
 2. **Reduced R&D spend** — syndicated research means each member pays 1/N of the cost
 3. **Faster time to standard** — coordination accelerates the whole field; the first architecture to standardize wins the market
@@ -241,7 +241,7 @@ This is the OCP (Open Compute Project) model applied to quantum computing resear
 
 ---
 
-## 7. THE ALLIANCE MANIFESTO
+## 7. THE ASSOCIATION MANIFESTO
 
 ### 7.1 Core Principles
 
@@ -272,12 +272,12 @@ This is the OCP (Open Compute Project) model applied to quantum computing resear
 
 ## 8. IMMEDIATE NEXT ACTIONS
 
-### 8.1 Alliance Formation (Program Agent — Now)
+### 8.1 ASSOCIATION Formation (Program Agent — Now)
 
 | # | Action | Priority |
 |:--|:-------|:---------|
-| 1 | Publish Alliance Charter as standalone Zenodo paper + DOI | P0 |
-| 2 | Create "QWAV Research Alliance" section on qnfo.github.io/QWAV | P0 |
+| 1 | Publish ASSOCIATION Charter as standalone Zenodo paper + DOI | P0 |
+| 2 | Create "QWAV Industry Association" section on qnfo.github.io/QWAV | P0 |
 | 3 | Draft membership agreement templates (Academic, Startup, Enterprise, Foundry) | P1 |
 | 4 | Identify 5-10 founding member targets (academic + industry) | P1 |
 | 5 | Publish v0.1 Tree Topology Architecture Standard (analogous to RFC) | P0 |
@@ -302,4 +302,5 @@ This is the OCP (Open Compute Project) model applied to quantum computing resear
 
 ---
 
-*End of QWAV Manufacturing & Commercial Viability Blueprint. QWAV is not a manufacturer. QWAV is not a startup. QWAV is the industry coordination body for ultrametric quantum computing architecture — the IEEE of quantum error correction.*
+*End of QWAV Manufacturing & Commercial Viability Blueprint. QWAV is not a manufacturer. QWAV is not a startup. QWAV is the Industry Association for ultrametric quantum computing architecture — the IEEE/SEMI of quantum error correction.*
+
