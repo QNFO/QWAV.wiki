@@ -13,6 +13,6 @@
 
 ---
 
-## Manufacturing & Commercialization
+## Research Alliance
 [Manufacturing Blueprint](Manufacturing-Blueprint)
 [Tree Topology Specifications](Tree-Topology-Specifications)

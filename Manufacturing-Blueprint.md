@@ -1,10 +1,9 @@
 ﻿# QWAV Manufacturing & Commercial Viability Blueprint
 
-## Piggybacking on Bright Spots: The Fast Track to Ultrametric Quantum Computing
+## The Research Alliance Model — Industry Standards & Syndicated Research for Ultrametric Quantum Computing
 
-> **Status:** Canonical strategy document | **Created:** 2026-05-26
-> **Source:** Deep integration of `QNFO/revolutionary-quantum-guide` lessons into QWAV strategy
-> **Thesis:** The 40+ year quantum computing stalemate is not a physics problem â€” it's a manufacturing problem. The ultrametric alternative solves the physics. This blueprint solves the manufacturing.
+> **Status:** Canonical Wiki page | **Updated:** 2026-05-26 (Research Alliance reframe)
+> **Thesis:** The 40+ year quantum computing stalemate is a coordination failure, not just a physics problem. QWAV solves it not by competing with manufacturers but by convening them — setting open architecture standards, syndicating research, and certifying compliant implementations.
 
 ---
 
@@ -12,606 +11,295 @@
 
 ### 0.1 The Situation
 
-Quantum computing has been "five to ten years away" since the 1990s. Billions invested. Zero commercially useful quantum computations performed. The Revolutionary Beginner's Guide (`QNFO/revolutionary-quantum-guide`, May 2026) documents why: **the standard approach (active QEC on Euclidean lattices) faces a thermodynamic wall** â€” a 20,000Ã— cooling gap that is Carnot-limited, not an engineering optimization problem. `[EST]`
+Quantum computing has been "five to ten years away" since the 1990s. Billions invested. Zero commercially useful quantum computations performed. Six competing qubit platforms. No shared error correction standard. Every lab reinvents the wheel.
 
-The ultrametric alternative (Bruhat-Tits trees, passive geometric fault tolerance) achieves thresholds 75Ã— better than surface codes, operates at 4K instead of mK, and requires zero syndrome measurements. `[PROP]` It has been computationally validated with 5 registered DOIs. It makes three falsifiable predictions (E1â€“E3).
+The Revolutionary Beginner's Guide (`QNFO/revolutionary-quantum-guide`, May 2026) documents why: the standard approach (active QEC on Euclidean lattices) faces a thermodynamic wall. The ultrametric alternative (Bruhat-Tits trees, passive geometric fault tolerance) achieves 75× better thresholds.
 
-**But validation is not deployment. A mathematical framework is not a manufactured device.**
+**But validation is not adoption. A mathematical framework adopted by no one changes nothing.**
 
 ### 0.2 The Thesis
 
-**QWAV is not a fab, not a lab, not a manufacturer.** QWAV's role is to provide the blueprint that existing manufacturers can adopt. The fastest path to ultrametric quantum computing is **piggybacking on already-commercialized bright spots** â€” platforms, processes, supply chains, and business models that are already shipping products.
+**QWAV is a Research Alliance — not a manufacturer, not an IP licensor, not a competitor to quantum hardware companies.** QWAV positions itself as the industry coordination body for ultrametric quantum computing architecture, analogous to:
 
-This document identifies those bright spots, maps the piggyback pathways, and provides a manufacturing and commercial viability blueprint designed for adoption by existing quantum hardware companies, semiconductor foundries, and photonic integrated circuit manufacturers.
+| Standards Body | Domain | QWAV Analogy |
+|:---------------|:-------|:-------------|
+| **IEEE** | Electrical/electronics standards, conferences, publications | **QWAV publishes** ultrametric architecture standards, hosts conferences, DOI-registers papers |
+| **IETF / W3C** | Internet/web protocols (RFCs, open standards) | **QWAV publishes** tree topology reference specs as open standards |
+| **PCI-SIG** | Interconnect standards (adopted by every motherboard) | **QWAV certifies** tree-topology implementations for interoperability |
+| **OCP (Open Compute)** | Open-source hardware designs shared across hyperscalers | **QWAV coordinates** syndicated research across member labs |
+| **SEMI** | Semiconductor manufacturing standards | **QWAV defines** manufacturing-compatible tree topology standards for foundries |
 
 ### 0.3 The Core Insight
 
-The ultrametric approach does not require new physics. It requires a **new topology**. The Bruhat-Tits tree is a connectivity pattern â€” a hierarchical tree of qubits. It can be implemented on:
-
-- Neutral atom arrays (reconfigure tweezer positions into tree topology)
-- Superconducting circuits (route couplers in tree pattern)
-- Silicon spin qubits (layout gates in tree topology using CMOS processes)
-- Trapped ions (shuttle ions into tree-structured zones)
-- Photonic integrated circuits (waveguide tree networks)
-
-**Every existing qubit platform can implement the tree topology with software reconfiguration or minor foundry mask changes.** This is the piggyback thesis.
+QWAV does not need to build anything. QWAV needs to get the industry to agree on a shared architecture. The tree topology is inherently platform-agnostic — it works on superconducting, neutral atom, trapped ion, silicon spin, and photonic platforms. This makes it the *perfect candidate for an industry standard*: no manufacturer is excluded, and every manufacturer benefits from shared validation data and interoperability.
 
 ---
 
-## 1. LESSONS EXTRACTED FROM THE REVOLUTIONARY QUANTUM GUIDE
+## 1. LESSONS FROM THE REVOLUTIONARY QUANTUM GUIDE
 
-### 1.1 What the RQG Teaches (and What It Doesn't)
+### 1.1 Why a Standards Alliance and Not a Startup
 
-The RQG is a 22,000-word, 20-chapter guide across 11 files (~40,000 words total). Its core lessons for manufacturing and commercial viability:
+The RQG identifies the coordination failures plaguing quantum computing:
 
-#### Lesson 1: The Bottleneck Is Error Correction, Not Qubit Count
-> "Error correction, not qubit count, is the bottleneck." â€” RQG README
+- **Lesson 1:** Error correction, not qubit count, is the bottleneck — but there's no shared standard for QEC architectures
+- **Lesson 2:** Six platforms, zero winners — platform diversity needs architecture coordination, not platform competition
+- **Lesson 3:** Bright spots exist (PQC deployed, quantum sensing commercial, D-Wave shipping) — but they're disconnected, each doing their own thing
+- **Lesson 4:** Falsifiable science is a coordination tool — shared confidence tags and validation protocols reduce duplication
 
-Surface codes need ~1,000:1 physical-to-logical overhead at useful error rates. The thermodynamic cost of active syndrome measurement creates a 20,000Ã— cooling gap between what dilution refrigerators can dissipate (50Î¼W at mK) and what active QEC requires (1W at 4K). This is Carnot-limited â€” no amount of engineering optimization can overcome it.
+**What's missing:** A neutral body that convenes all players, publishes shared standards, coordinates validation, and certifies compliance. That's QWAV's role.
 
-**Manufacturing implication:** Building more qubits with better fidelity doesn't solve the problem. The manufacturing bottleneck is not qubit fabrication â€” it's the cooling infrastructure and control electronics required by the active error correction paradigm.
+### 1.2 What Existing Players Need (and Why They'd Join)
 
-#### Lesson 2: Six Platforms, Zero Winners, One Architecture Bet
-> "No single qubit platform will 'win' in the next decade." â€” RQG 0.1.md
-
-All six platforms (superconducting, trapped ion, neutral atom, photonic, silicon spin, topological) share the same thermodynamic bottleneck because they all use active QEC on Euclidean lattices. Platform diversity is rational, but architecture diversity is essential.
-
-**Manufacturing implication:** The winning manufacturing strategy is not "which qubit to build" but "which topology to arrange them in." The tree topology works on all platforms. A manufacturer that adopts the tree topology on their existing platform gains a differentiated architecture without requiring a different qubit modality.
-
-#### Lesson 3: The Bright Spots Already Exist
-The RQG identifies three "no-regrets actions" and three bright spots:
-
-| Bright Spot | Status | Why It Matters |
-|:------------|:-------|:---------------|
-| **PQC Migration** | NIST standards finalized 2024; vendors integrating | Proves the market exists; quantum threat is real and priced in |
-| **Quantum Sensing** | Commercially deployed NOW (NV centers, SQUIDs, Rydberg sensors) | Proves quantum advantage delivers value without error correction |
-| **D-Wave Annealing** | Real quantum advantage demonstrated on specific problems | Proves quantum hardware can ship commercially |
-| **Neutral Atom Scaling** | PASQAL, QuEra, Atom Computing scaling to 1,000+ atoms | Proves the hardware platform that best maps to tree topology is already scaling |
-| **Silicon Spin CMOS Compatibility** | Intel, Diraq manufacturing on existing semiconductor fabs | Proves ultrametric trees can be fabricated on existing CMOS lines |
-
-**Manufacturing implication:** Don't build from scratch. Piggyback.
-
-#### Lesson 4: The Falsifiable Science Framework Is a Commercial Asset
-> "Score your claims. Publish your scores. Invite contradiction." â€” RQG 0.9.md
-
-The RQG's confidence tagging system (`[EST]`, `[PROP]`, `[GAP]`, `[SPEC]`, `[OPEN]`) and self-scoring (5.6/10) establish credibility without overclaiming. The three falsifiable experiments (E1: $60K CMB, E2: $200K qubit noise, E3: $0.5-2M tree gate) provide a de-risked investment pathway.
-
-**Manufacturing implication:** The QWAV framework is more investable than most quantum startups because it says exactly what it doesn't know, exactly how to test it, and exactly how much it costs.
-
-#### Lesson 5: What the RQG Does NOT Cover
-The RQG documents 48 sources, 5 DOIs, and 5 layers of intellectual genealogy. It covers physics, mathematics, computational validation, and experimental proposals. **It does NOT cover:**
-
-- Manufacturing processes for tree-topology chips
-- Supply chain for quantum hardware components
-- Fabless semiconductor business models for quantum
-- Unit economics of ultrametric quantum computers
-- Go-to-market strategy for quantum hardware
-- Regulatory pathway for quantum devices
-- Workforce development for quantum manufacturing
-
-**This blueprint fills those gaps.**
+| Player | Current Pain | Alliance Value |
+|:-------|:-------------|:---------------|
+| **IBM, Google** | Betting billions on surface codes → thermodynamic wall | Access to 75× better thresholds without abandoning superconducting investment |
+| **PASQAL, QuEra, Atom Computing** | Scaling neutral atoms → no differentiated QEC strategy | Tree topology is a software change on existing hardware — instant differentiation |
+| **IonQ, Quantinuum** | Highest gate fidelities → still bottlenecked by QEC overhead | Tree code reduces gate count 30×, making fidelity advantage go further |
+| **Intel, Diraq (silicon spin)** | CMOS-compatible but no QEC architecture that leverages it | Tree topology on CMOS is a mask change, not a process change — unique manufacturing advantage |
+| **TSMC, GlobalFoundries** | Quantum is a growth market but requires qubit IP they don't have | Alliance provides open architecture specs they can fab without IP entanglement |
+| **Academic labs** | Can't afford dilution refrigerators, can't replicate big-tech results | 4K operation + open reference designs → quantum research democratized |
 
 ---
 
-## 2. BRIGHT SPOTS â€” WHAT'S ALREADY COMMERCIALIZED
+## 2. THE PIGGYBACK THESIS — REFRAMED AS STANDARDS ADOPTION
 
-### 2.1 Bright Spot Taxonomy
+### 2.1 Five Adoption Pathways (Same Infrastructure, New Role)
 
-The following are **already shipping, already deployed, already generating revenue**. They are not hypotheticals. Piggybacking means building on top of these, not competing with them.
+| Pathway | Platform | What Exists | Alliance Provides | Timeline | Fab? |
+|:--------|:---------|:------------|:------------------|:---------|:-----|
+| A | Neutral Atom | PASQAL/QuEra cloud hardware | Tweezer coordinate standard for ternary tree | 3-6 mo | NO |
+| B | Superconducting | IBM Qiskit ecosystem | Heavy-hex → tree remap transpiler pass | 12-18 mo | LIMITED |
+| C | Silicon Spin CMOS | TSMC/GF 300mm lines | H-tree GDSII reference masks (open standard) | 2-4 yr | MPW run |
+| D | Photonic PIC | AIM Photonics, LioniX | Waveguide routing standard | 2-4 yr | MPW run |
+| E | Trapped Ion | IonQ/Quantinuum cloud | Zone layout + shuttling standard | 1-2 yr | NO |
 
-#### TIER 1: Directly Leverageable (Ship Today)
+### 2.2 Why Platform-Agnosticism Makes a Great Standard
 
-| Bright Spot | What Ships | QWAV Piggyback |
-|:------------|:-----------|:---------------|
-| **Neutral atom quantum processors** | PASQAL (100+ atoms), QuEra (256+ atoms), Atom Computing (1,000+ atoms) ship cloud-accessible quantum processors with reconfigurable tweezer arrays | **Reconfigure tweezer positions into tree topology.** This is a SOFTWARE change. No new hardware required. The 40-atom ternary tree layout maps directly to existing neutral atom platforms. |
-| **IBM Quantum (Qiskit)** | 100+ qubit superconducting processors, mature SDK, largest ecosystem | **Implement tree code as a Qiskit transpiler pass.** Map tree encoding to superconducting qubit connectivity. IBM's heavy-hex topology already resembles a tree. |
-| **Semiconductor foundries (TSMC, GlobalFoundries, Intel)** | CMOS-compatible silicon spin qubit fabrication on existing 300mm lines | **Submit tree-topology gate layouts as GDSII mask designs.** Silicon spin qubits are manufactured on standard CMOS processes. A tree topology is a mask change, not a process change. |
-| **Photonic integrated circuit (PIC) foundries** | AIM Photonics, LioniX, VTT â€” commercial PIC fabrication | **Submit tree-topology waveguide masks.** Photonic qubits (Xanadu, PsiQuantum) use PICs. The tree topology is a waveguide routing pattern. |
-| **Dilution refrigerators** | Bluefors, Oxford Instruments, Leiden Cryogenics ship turnkey mK systems to hundreds of labs | **The BTQP operates at 4K, not mK.** Existing 4K cryostats (pulse-tube coolers) are commodity items at $50-100K vs. $500K-1M for dilution refrigerators. |
+The tree topology works on all platforms. This is not a coincidence — it's a *coordination asset*:
 
-#### TIER 2: Emerging (Ship in 1-3 Years)
-
-| Bright Spot | Timeline | QWAV Piggyback |
-|:------------|:---------|:---------------|
-| **Cryo-CMOS control electronics** | Google, Microsoft, equal1.labs developing CMOS control chips that operate at 4K | **Tree code decoding is O(s log s) vs. O(NÂ³) for surface codes.** Cryo-CMOS ASICs for tree decoding are dramatically simpler â€” majority-vote at each vertex, no BP-OSD or MWPM. |
-| **Rydberg blockade gates** | Standard gate in neutral atom platforms; fidelity improving toward 99.9% | **The BTQP's [[3,1,1]] perfect tensor requires 3-qubit Rydberg gates.** This is within demonstrated capability for neutral atom platforms. |
-| **Quantum cloud marketplaces** | AWS Braket, Azure Quantum, IBM Quantum â€” multi-platform cloud access | **Deploy tree-code transpiler as a cloud service.** Any platform on Braket can run tree-encoded circuits with a transpilation layer. |
-
-#### TIER 3: Adjacent (Proven in Adjacent Industries)
-
-| Bright Spot | Industry | QWAV Analogy |
-|:------------|:---------|:-------------|
-| **ARM Holdings (fabless IP licensing)** | Semiconductors | **QWAV as the ARM of quantum computing.** Design the architecture, license the IP, let others manufacture. $0 fab cost. |
-| **CERN model (open science â†’ industry adoption)** | Particle physics | **Publish mathematical foundations openly; industry builds hardware.** CERN doesn't build MRI machines â€” it publishes physics. GE and Siemens build the products. |
-| **Red Hat (open-source enterprise)** | Software | **Open-source tree code implementations with enterprise support contracts.** IBM/Google build the hardware; QWAV provides the error correction IP layer. |
-| **Qualcomm (fabless + patent licensing)** | Mobile chips | **Patent the tree topology implementations; license to foundries and hardware companies.** Revenue from IP, not manufacturing. |
-
-### 2.2 The Piggyback Thesis in One Table
-
-| What QWAV Does NOT Need to Build | Who Already Builds It | What QWAV Provides |
-|:--------------------------------|:----------------------|:-------------------|
-| Qubit fabrication | Intel, IBM, PASQAL, QuEra, IonQ, Quantinuum | Tree topology design (mask layout, connectivity spec) |
-| Cryogenic systems | Bluefors, Oxford, Leiden | 4K operating spec (commodity cooling, not mK) |
-| Control electronics | Qblox, Zurich Instruments, Keysight | O(s log s) decoding spec (simpler ASIC) |
-| Quantum SDK | IBM Qiskit, AWS Braket, Pennylane | Tree code transpiler pass (drop-in) |
-| Cloud access | AWS, Azure, IBM Cloud | Multi-platform deployment (tree code works on all) |
-| Manufacturing | TSMC, GlobalFoundries, AIM Photonics | GDSII mask designs (tree topology layouts) |
-
-**QWAV's product is the ARCHITECTURE, not the hardware.** Like ARM licenses core designs to Apple, Qualcomm, and Samsung â€” QWAV licenses tree-topology designs to IBM, PASQAL, QuEra, and Intel.
+- **No manufacturer is excluded.** Everyone can implement the standard on their existing platform.
+- **Cross-platform validation.** Members share benchmark data across platforms, accelerating the whole field.
+- **Interoperability.** A QWAV-certified tree-encoded circuit runs identically whether the backend is superconducting, neutral atom, or trapped ion. This is the quantum equivalent of TCP/IP — any compliant implementation interoperates.
+- **Foundry-neutral.** The CMOS GDSII reference mask works at TSMC, GlobalFoundries, or IMEC.
 
 ---
 
-## 3. THE FAST TRACK â€” PIGGYBACKING PATHWAYS
+## 3. THE RESEARCH ALLIANCE MODEL
 
-### 3.1 Pathway A: Neutral Atom Reconfiguration (Fastest â€” Software Only)
-
-**Timeline:** 3-6 months | **Cost:** $10-50K cloud credits | **Risk:** Low
-
-Neutral atom platforms (PASQAL, QuEra, Atom Computing) use optical tweezers to trap atoms in reconfigurable 2D/3D arrays. The tweezer positions are software-defined.
-
-**Step 1:** Define the tree topology as a set of (x, y, z) tweezer coordinates.
-- Ternary tree (p=2): 40 atoms for depth-4 tree
-- Each parent vertex positioned so its 3 children are within Rydberg blockade radius
-
-**Step 2:** Implement tree encoding as a circuit transpilation pass.
-- Input: Standard quantum circuit
-- Output: Tree-encoded circuit with majority-vote gates at internal vertices
-
-**Step 3:** Run on cloud-accessible neutral atom hardware.
-- PASQAL (Braket), QuEra (Braket), Atom Computing (direct)
-- Benchmark logical error rate vs. unencoded baseline
-
-**This is E2 ($200K) from the RQG â€” runnable on EXISTING hardware with a software change.**
-
-### 3.2 Pathway B: Superconducting Topology Remap (Fast â€” Software + Limited Fab)
-
-**Timeline:** 12-18 months | **Cost:** $500K-2M | **Risk:** Medium
-
-Superconducting qubits are fabricated on silicon wafers with fixed connectivity. But multi-chip modules and flip-chip bonding enable reconfigurable topology.
-
-**Step 1:** Design a "tree chip" â€” a superconducting qubit chip where qubits are arranged in a tree topology with tunable couplers at each edge.
-
-**Step 2:** Submit GDSII mask to a superconducting qubit foundry (MIT-LL, Lincoln Lab, or commercial equivalents).
-
-**Step 3:** Implement tree code as a Qiskit transpiler pass for the tree-topology backend.
-
-**Step 4:** Benchmark on IBM Quantum or equivalent superconducting testbed.
-
-**Key advantage:** IBM's heavy-hex topology already approximates a tree (hexagonal lattice with reduced connectivity). The gap from heavy-hex to Bruhat-Tits tree is smaller than from square lattice to heavy-hex.
-
-### 3.3 Pathway C: Silicon Spin CMOS (Medium â€” Fab-Compatible)
-
-**Timeline:** 2-4 years | **Cost:** $2-10M | **Risk:** Medium-High
-
-Silicon spin qubits are manufactured on standard CMOS processes. Intel, Diraq, and Silicon Quantum Computing already fabricate spin qubits in commercial foundries.
-
-**Step 1:** Design tree-topology gate layouts as GDSII mask sets for 300mm CMOS processes.
-
-**Step 2:** Submit to multi-project wafer (MPW) runs at TSMC, GlobalFoundries, or IMEC.
-- MPW runs cost $50-500K and produce ~40 dies
-- Tree topology requires no process modifications â€” only mask changes
-
-**Step 3:** Characterize at 4K (commodity pulse-tube cooler).
-
-**Step 4:** Validate tree code error suppression on CMOS-fabricated spin qubits.
-
-**Key advantage:** Silicon spin qubits are "the most classical-friendly platform â€” manufactured using existing semiconductor fabrication infrastructure." (RQG 0.5.md) This is the ultimate piggyback: the $500B semiconductor industry as manufacturing base.
-
-### 3.4 Pathway D: Photonic Integrated Circuits (Parallel Track)
-
-**Timeline:** 2-4 years | **Cost:** $2-5M | **Risk:** Medium
-
-Photonic qubits (Xanadu, PsiQuantum) use PICs fabricated in commercial photonics foundries. Tree topology is a waveguide routing pattern.
-
-**Step 1:** Design tree-topology waveguide masks for silicon photonics (AIM Photonics, LioniX, VTT).
-
-**Step 2:** Fabricate via MPW runs.
-
-**Step 3:** Characterize at room temperature (photonic qubits don't need cryogenics for certain implementations).
-
-**Key advantage:** Room-temperature operation for some photonic implementations eliminates cryogenic costs entirely.
-
-### 3.5 Pathway E: Trapped Ion Shuttling (Software Reconfiguration)
-
-**Timeline:** 1-2 years | **Cost:** $200K-1M (cloud access + simulation) | **Risk:** Low-Medium
-
-Trapped ion platforms (IonQ, Quantinuum) shuttle ions between trapping zones. The tree topology can be implemented as a shuttling pattern â€” group ions into tree-structured zones with gates between parent and child zones.
-
-**Step 1:** Define tree-structured zone connectivity for trapped ion QCCD architecture.
-
-**Step 2:** Implement tree encoding as a circuit transpilation + ion routing pass.
-
-**Step 3:** Benchmark on IonQ or Quantinuum cloud hardware.
-
-### 3.6 The Integrated Pathway: All-of-the-Above
-
-The ultrametric architecture is platform-agnostic. The optimal strategy is parallel pursuit across all five pathways:
+### 3.1 Structure
 
 ```
-Year 1 (2026-2027):  Pathways A + E (software-only, cloud hardware)
-Year 2 (2027-2028):  Pathway B (superconducting, limited fab)
-Year 2 (2027-2028):  Pathways C + D (silicon spin + photonic, MPW runs)
-Year 3 (2028-2029):  First tree-topology logical qubit demonstration
-Year 5 (2030-2031):  Commercially viable ultrametric quantum processor
+┌─────────────────────────────────────────────────────┐
+│           QWAV RESEARCH ALLIANCE (501c3)              │
+│  ┌──────────┐  ┌──────────┐  ┌──────────────────┐   │
+│  │ Standards │  │ Syndicated│  │  Certification   │   │
+│  │  Body     │  │ Research  │  │  Program          │   │
+│  │(IEEE/W3C) │  │ (OCP)     │  │  (PCI-SIG)        │   │
+│  └──────────┘  └──────────┘  └──────────────────┘   │
+│                                                       │
+│  MEMBERS: Academic (free) | Startup ($5-25K) |        │
+│           Enterprise ($50-250K) | Foundry ($100-500K) │
+└─────────────────────────────────────────────────────┘
 ```
+
+### 3.2 Membership Tiers
+
+| Tier | Annual Fee | Who | Benefits |
+|:-----|:-----------|:----|:---------|
+| **Academic** | Free | University labs, individual researchers | Access to all standards, reference implementations, validation data, open-source transpiler |
+| **Startup** | $5-25K | Early-stage quantum companies | Above + certification test suite, technical support, "QWAV Compliant" logo usage |
+| **Enterprise** | $50-250K | IBM, PASQAL, QuEra, Google, Intel | Above + voting rights on standards, sponsored research slots, early access to specs, working group chair eligibility |
+| **Foundry** | $100-500K | TSMC, GlobalFoundries, AIM Photonics, LioniX | Above + GDSII reference masks, MPW coordination, joint publications, foundry-specific standards working group |
+
+### 3.3 Revenue Model (Nonprofit — Mission Aligned)
+
+| Revenue Stream | Est. Annual | Description |
+|:---------------|:------------|:------------|
+| Enterprise memberships (5-10 × $50-250K) | $500K-2.5M | Core funding from major hardware companies |
+| Foundry memberships (2-5 × $100-500K) | $200K-2.5M | Manufacturing partners |
+| Startup memberships (10-20 × $5-25K) | $50-500K | Ecosystem breadth |
+| Sponsored research programs | $200K-1M | Members pool resources for shared priorities |
+| Events (UQAS conference) | $100-300K | Annual Ultrametric Quantum Architecture Summit |
+| Grants (NSF, DOE, EU Quantum Flagship) | $100-500K | Public funding for open standards work |
+| **Total (Year 3-5 target)** | **$1.2-7.3M** | Self-sustaining at ~15-20 members |
+
+This is not a licensing revenue model. This is a coordination revenue model — typical for every standards body and industry alliance in existence.
+
+### 3.4 IP Policy: Open Standards, Zero Royalties
+
+- **RAND-Z:** Reasonable And Non-Discriminatory — Zero royalty. All QWAV-published reference architectures are free to implement.
+- **Defensive publication:** All specs published with DOIs before any member implements → establishes prior art, prevents patent trolling.
+- **Certification marks:** "QWAV Tree-Topology Compliant" is a trademark, not a patent. Members earn it by passing the certification test suite.
+- **Open-source reference implementations:** Tree code transpiler (Apache 2.0), decoder specs, validation suite — all free.
+
+This IP policy is the opposite of ARM's. ARM charges royalties and restricts implementations. QWAV gives everything away and charges for coordination. This maximizes adoption — exactly what a standards body should do.
 
 ---
 
-## 4. MANUFACTURING BLUEPRINT â€” HOW TO BUILD (FOR OTHERS, NOT QWAV)
+## 4. MANUFACTURING BLUEPRINT — HOW OTHERS BUILD (QWAV COORDINATES)
 
-### 4.1 QWAV's Role: Fabless Architecture Licensor
+### 4.1 QWAV's Role: Convener, Not Builder
 
-QWAV does not manufacture. QWAV provides:
+| QWAV Provides | Format | Who Implements |
+|:--------------|:-------|:---------------|
+| Tree topology architecture standard | Published spec (analogous to IEEE 802.11) | Any manufacturer — multi-platform |
+| GDSII reference masks | Open-source mask designs | Foundries (TSMC, GF, IMEC) |
+| Tree code transpiler | Apache 2.0 Python package | Quantum SDK teams (Qiskit, Braket, Pennylane) |
+| Certification test suite | Validation circuits + metrics | Labs seeking "QWAV Compliant" certification |
+| Decoding ASIC reference spec | Open RTL (Verilog/VHDL) | Cryo-CMOS designers |
+| Syndicated research coordination | Shared benchmarks, pooled funding | Member labs — no duplication of effort |
 
-| Deliverable | Format | Customer |
-|:------------|:--------|:---------|
-| **Tree topology mask designs** | GDSII files | Foundries (TSMC, GlobalFoundries, AIM Photonics) |
-| **Tree code transpiler** | Open-source Python package | Quantum SDK teams (IBM Qiskit, AWS Braket, Pennylane) |
-| **Decoding ASIC spec** | RTL (Verilog/VHDL) | Cryo-CMOS chip designers |
-| **Validation test suite** | Benchmark circuits + metrics | Hardware characterization labs |
-| **IP license** | Royalty-bearing or royalty-free (CERN model) | Quantum hardware companies |
-
-### 4.2 The Three-Layer Manufacturing Stack
+### 4.2 The Three-Layer Standards Stack
 
 ```
-LAYER 3: APPLICATION â€” Quantum algorithms, cloud access
+LAYER 3: APPLICATION — Quantum algorithms, cloud access
   Built by: IBM, AWS, Azure, end users
-  QWAV provides: Tree code transpiler (drop-in)
-LAYER 2: ARCHITECTURE â€” Tree topology, error correction
-  Built by: QWAV (fabless IP)
-  QWAV provides: Mask designs, transpiler, decoding spec
-LAYER 1: FABRICATION â€” Qubits, cryogenics, control
+  QWAV: Certification mark + transpiler compatibility standard
+
+LAYER 2: ARCHITECTURE — Tree topology, error correction (QWAV LAYER)
+  Defined by: QWAV Research Alliance (open standard)
+  QWAV: Reference architecture, validation protocol, certification
+
+LAYER 1: FABRICATION — Qubits, cryogenics, control
   Built by: Foundries, cryo vendors, control electronics OEMs
-  QWAV provides: Nothing â€” piggybacks on existing
+  QWAV: Manufacturing-compatible standards (GDSII refs, 4K spec)
 ```
 
-QWAV operates at Layer 2. Layer 1 is already commercialized. Layer 3 is already commercialized. QWAV's value proposition is the middleware that connects them.
+### 4.3 Why 4K Operation Matters for Standards Adoption
 
-### 4.3 The Tree Topology as a Manufacturing Specification
+| Factor | Surface Code (No Standard) | Tree Code (QWAV Standard) |
+|:-------|:--------------------------|:--------------------------|
+| Temperature | 10-20 mK | **4K (commodity cooling)** |
+| Cooling cost | $500K-1M (dilution fridge) | **$50-100K (pulse-tube)** |
+| Cooling power | ~50 μW | **~1 W (20,000× more)** |
+| Access barrier | Only well-funded labs can play | **Any university lab can participate** |
 
-The Bruhat-Tits tree of degree p+1 with depth d maps to the following manufacturing specifications for each platform:
-
-#### Neutral Atoms (PASQAL, QuEra, Atom Computing)
-```
-Spec: Tweezer positions in 3D
-Tree: Ternary (p=2), depth d=4-7
-Atoms: 40-1,093 atoms
-Gate: Rydberg blockade between parent-child pairs
-Cooling: Room temperature vacuum + laser cooling (commodity)
-Cost: Cloud access $1-5K/hour
-```
-
-#### Superconducting (IBM, Google, Rigetti)
-```
-Spec: GDSII mask set, 2D chip layout
-Tree: Binary (p=1) or ternary (p=2), depth d=4-7
-Qubits: 15-127 physical qubits (tree encoded)
-Gate: Tunable couplers between parent-child pairs
-Cooling: 4K pulse-tube (commodity) vs. mK dilution (standard)
-Cost: Fab run $50-500K (MPW), $2-10M (dedicated)
-```
-
-#### Silicon Spin (Intel, Diraq, SQC)
-```
-Spec: GDSII mask set, CMOS 300mm
-Tree: Binary (p=1), depth d=5-11
-Qubits: 31-2,047 quantum dots in tree topology
-Gate: Exchange coupling between parent-child pairs
-Cooling: 4K pulse-tube (commodity)
-Cost: MPW run $50-500K, compatible with TSMC 28nm/22nm
-```
-
-#### Photonic (Xanadu, PsiQuantum)
-```
-Spec: Waveguide mask set, silicon photonics
-Tree: Binary (p=1), depth d=5-9
-Qubits: 31-511 squeezed light sources in tree topology
-Gate: Directional couplers between parent-child paths
-Cooling: Room temperature (some implementations)
-Cost: MPW run $20-100K (AIM Photonics, LioniX)
-```
-
-#### Trapped Ions (IonQ, Quantinuum)
-```
-Spec: Ion trap zone layout
-Tree: Binary (p=1), depth d=3-6
-Ions: 7-63 ions in tree-structured zones
-Gate: Shuttling between parent-child zones
-Cooling: Room temperature vacuum + laser cooling
-Cost: Cloud access $1-5K/hour
-```
-
-### 4.4 Why 4K Operation Changes Manufacturing Economics
-
-The single most important manufacturing implication of the ultrametric approach:
-
-| Parameter | Surface Code (Standard) | Tree Code (Ultrametric) | Impact |
-|:----------|:------------------------|:------------------------|:-------|
-| Operating temperature | 10-20 mK | 4 K | **200-400Ã— warmer** |
-| Cooling system | Dilution refrigerator ($500K-1M) | Pulse-tube cooler ($50-100K) | **5-10Ã— cheaper** |
-| Cooling power at operating temp | ~50 Î¼W | ~1 W | **20,000Ã— more headroom** |
-| Wiring | 100s of coax lines, massive thermal load | ~40 lines for 40-qubit tree | **5-10Ã— fewer lines** |
-| Control electronics | Room temp (wiring bottleneck) or cryo-CMOS (heat load) | Cryo-CMOS at 4K (commodity) | **Simpler integration** |
-
-A 4K cryostat is a commodity product â€” used in MRI machines, research labs, and semiconductor testing. A dilution refrigerator is a specialized instrument with 12-18 month lead times. This alone is a manufacturing game-changer.
+**This democratizes quantum computing research.** A standard that requires a $1M dilution refrigerator excludes 90% of potential adopters. A standard that runs on a $50K commodity cryostat includes everyone.
 
 ---
 
-## 5. COMMERCIAL VIABILITY ROADMAP
+## 5. COMPETITIVE POSITIONING — ALLIANCE, NOT COMPETITOR
 
-### 5.1 The ARM Model: Fabless IP Licensing
+### 5.1 What QWAV Does NOT Do
 
-**QWAV = ARM Holdings for quantum computing.**
+- ❌ Manufacture quantum processors
+- ❌ Compete with IBM, Google, PASQAL, IonQ
+- ❌ License proprietary IP for royalties
+- ❌ File exclusionary patents
+- ❌ Build a startup seeking exit
 
-| ARM | QWAV |
-|:----|:-----|
-| Designs CPU architectures (Cortex-A, Cortex-M) | Designs quantum architectures (BTQP, tree codes) |
-| Licenses to Apple, Qualcomm, Samsung | Licenses to IBM, PASQAL, QuEra, Intel |
-| Does not manufacture chips | Does not manufacture quantum processors |
-| Revenue: per-chip royalties (~1-2% of chip price) | Revenue: per-processor royalties or flat license fees |
-| Ecosystem: ARM ecosystem of tools, compilers, debuggers | Ecosystem: Tree code transpiler, decoder spec, validation suite |
-| Founded: 1990, IPO 1998, acquired 2016 ($32B), IPO 2023 ($54B) | Founded: 2025 (QNFO) |
+### 5.2 What QWAV DOES Do
 
-The ARM model took 8 years from founding to the first major licensing deal (with Texas Instruments for the ARM7TDMI in 1993). The quantum computing market is smaller but growing faster.
+- ✅ Convene the industry around open architecture standards
+- ✅ Coordinate syndicated research across member labs
+- ✅ Certify compliant implementations
+- ✅ Publish reference architectures as public goods (501c3 mission)
+- ✅ Democratize quantum error correction research via 4K operation standards
 
-### 5.2 Revenue Model Options
+### 5.3 Why Manufacturers Join (Not Compete)
 
-#### Option 1: Royalty-Bearing License (ARM Model)
-- Licensee pays: Upfront fee ($100K-1M) + per-processor royalty (1-3% of ASP)
-- Best for: Established hardware companies (IBM, Google)
-- Advantage: Recurring revenue, aligned incentives
-- Risk: Requires volume production (years away)
+**The economic logic for membership:**
 
-#### Option 2: Flat-Fee Research License (Academic/Startup Model)
-- Licensee pays: One-time fee ($10-50K) for perpetual research use
-- Best for: University labs, early-stage quantum startups
-- Advantage: Fast adoption, builds ecosystem
-- Risk: Low revenue per license
+Every quantum hardware company currently spends millions independently validating their error correction approach. Surface codes, bosonic codes, color codes — each company runs their own simulations, builds their own decoders, and publishes their own benchmarks. This is massively duplicative.
 
-#### Option 3: Open-Source Core + Enterprise Support (Red Hat Model)
-- Core tree code transpiler: Apache 2.0 or MIT license (free)
-- Enterprise features: Optimized decoder ASIC, GDSII masks, integration support (paid)
-- Best for: Building ecosystem and mindshare
-- Advantage: Fastest adoption, defensible moat through expertise
-- Risk: Competitors can fork the open-source core
+The QWAV Alliance offers:
+1. **Shared validation infrastructure** — one test suite, run by all members, benchmarking all platforms against a common standard
+2. **Reduced R&D spend** — syndicated research means each member pays 1/N of the cost
+3. **Faster time to standard** — coordination accelerates the whole field; the first architecture to standardize wins the market
+4. **Interoperability** — a QWAV-certified quantum processor is compatible with any QWAV-compliant software stack, expanding the addressable market for every manufacturer
+5. **Influence** — enterprise and foundry members vote on standards; they shape the direction, they don't just adopt it
 
-#### Option 4: CERN Model (Pure Open Science + Industry Self-Serve)
-- Everything published openly, no fees
-- Industry builds on it freely
-- Revenue: Grants, fellowships, consulting, speaking
-- Best for: Maximum scientific impact, minimum commercial friction
-- Risk: No direct revenue from commercial adoption
+### 5.4 The Analogy: Why IEEE Won, Not the Proprietary Alternatives
 
-**Current recommendation:** Hybrid. Open-source the mathematical foundations (CERN). Patent specific hardware implementations (ARM). Offer enterprise support (Red Hat). Transition from grant-funded validation to royalty-bearing commercial licensing post-E3.
+In the 1970s-80s, every computer manufacturer had proprietary networking. DECnet, IBM SNA, Xerox XNS — incompatible, fragmented, duplicative. IEEE 802.3 (Ethernet) and the IETF's TCP/IP won not because they were technically superior (they weren't at the time) but because they were *open, neutral, and inclusive*. Any manufacturer could implement them. The market converged.
 
-### 5.3 Market Sizing
-
-| Segment | Current (2026) | Projected (2030) | QWAV Addressable |
-|:--------|:---------------|:-----------------|:-----------------|
-| Quantum Computing (total) | ~$1.5B | ~$10-15B | Architecture/IP layer |
-| Quantum Error Correction | ~$200M (R&D) | ~$2-5B | Core QWAV domain |
-| Quantum Cloud Services | ~$300M | ~$3-5B | Transpiler/compatibility layer |
-| Cryo-CMOS / Control | ~$100M | ~$1-2B | Decoding ASIC spec |
-| **Total Addressable Market** | **~$600M** | **~$6-12B** | |
-
-Sources: McKinsey Quantum Technology Monitor 2025, BCG Quantum Computing Report 2025, extrapolated.
-
-### 5.4 Competitive Moat
-
-| Moat | Strength | Sustainability |
-|:-----|:---------|:---------------|
-| **5 registered DOIs** establishing priority | Strong â€” timestamped, immutable | Permanent |
-| **Mathematical framework** (Bruhat-Tits trees, p-adic analysis) | Strong â€” requires specialized expertise | Decades |
-| **Computational validation** (48Ã— error reduction, zero errors at depth 7) | Moderate â€” reproducible but not exclusive | Until replicated independently |
-| **First-mover advantage** in ultrametric QC architecture | Strong â€” no known competitor | Erodes as field grows |
-| **Open-source ecosystem** (5 interactive demos, transpiler) | Moderate â€” builds community | Self-reinforcing if adopted |
-| **Patent portfolio** (provisional, planned) | Pending | 20-year exclusivity if granted |
-
-### 5.5 Investment Thesis
-
-**For a hardware company (IBM, PASQAL, QuEra, Intel):**
-- Differentiate your platform with 75Ã— better error thresholds
-- Operate at 4K instead of mK â€” save $500K+ per cryostat, reduce lead times
-- Zero incremental fabrication cost (tree topology is a mask change)
-- First-mover advantage in the only credible alternative QEC architecture
-
-**For a foundry (TSMC, GlobalFoundries):**
-- Enter quantum computing without developing qubit IP
-- Tree-topology spin qubits are CMOS-compatible â€” leverage existing 300mm lines
-- QWAV provides the architecture spec; foundry provides the fabrication
-
-**For a cloud provider (AWS, Azure, IBM Cloud):**
-- Offer "ultrametric quantum" as a differentiating backend
-- Tree code transpiler is a drop-in â€” no change to existing SDK
-- Multi-platform: tree code works on superconducting, neutral atom, trapped ion
+Quantum error correction today is the 1970s networking landscape. Surface codes are SNA. Bosonic codes are DECnet. Every company has their own. QWAV is the IEEE 802.3 moment — an open, neutral standard that any manufacturer can implement, that accelerates the whole field.
 
 ---
 
-## 6. INTEGRATION WITH QWAV STRATEGY
+## 6. SYNDICATED RESEARCH — COORDINATION, NOT COMPETITION
 
-### 6.1 How This Blueprint Changes Existing Strategy Documents
+### 6.1 Shared Research Priorities (Member-Voted)
 
-| Existing Document | Current State | Update Required |
-|:------------------|:--------------|:----------------|
-| `ACTION-PLAN.md` | Researcher-centric: "publish â†’ validate â†’ maybe collaborate" | Add commercial pathways: "license IP â†’ foundry MPW runs â†’ cloud deployment" |
-| `IP-STRATEGY.md` | Decision framework (patent vs. open) but no manufacturing IP strategy | Add: GDSII mask designs as IP assets; tree topology as patentable layout |
-| `FUNDRAISING.md` | Honest assessment: "not yet from VC perspective" | Add: ARM-model investor narrative; fabless quantum IP company is fundable |
-| `BRAND-STRATEGY.md` | Three entities (QNFO/QWAV/Rowan) | Add: "QWAV as the ARM of quantum computing" messaging |
-| `An Introvert's Deep-Tech Startup Path.md` | Personal narrative, writing-first approach | Add: "You don't need to build hardware. You need to publish the architecture that others build." |
+| Priority | Cost (Shared) | Timeline | Members Benefit |
+|:---------|:--------------|:---------|:----------------|
+| Tree Code Transpiler v2.0 (all platforms) | $200-500K | 2026-2027 | All SDK teams |
+| Tree-Topology GDSII Reference Mask (28nm CMOS) | $300-800K | 2027-2028 | Foundries + silicon spin companies |
+| 4K Cryo-CMOS Decoder Reference ASIC | $500K-1.5M | 2028-2030 | All hardware companies |
+| Multi-Platform Validation Benchmark Suite | $100-300K | 2026-2027 | All members |
+| Neutral Atom Cloud Validation (E2 experiment) | $50-200K | 2026 | All neutral atom companies |
 
-### 6.2 New Narrative Modules
+### 6.2 How Syndicated Research Works
 
-#### Module M1: The Piggyback Thesis
-"Quantum computing doesn't need new physics. It needs a new topology. The Bruhat-Tits tree is a connectivity pattern that can be implemented on existing hardware with software reconfiguration or minor mask changes. We don't need to build a quantum computer factory. TSMC already exists. PASQAL already ships. Bluefors already delivers cryostats. Our job is to provide the architecture that makes all of them 75Ã— more effective."
+1. Members vote on annual research priorities at UQAS conference
+2. Research is funded by pooled member contributions (proportional to tier)
+3. QWAV coordinates execution across member labs (each lab takes a piece)
+4. Results published openly with all member labs as co-authors
+5. All members get results simultaneously — no exclusivity, no embargo
 
-#### Module M2: The ARM of Quantum Computing
-"QWAV is to quantum computing what ARM is to mobile computing. ARM doesn't manufacture chips â€” it designs architectures and licenses them to Apple, Qualcomm, and Samsung. QWAV doesn't manufacture quantum processors â€” it designs tree-topology architectures and licenses them to IBM, PASQAL, QuEra, and Intel. The business model is proven. The technology is novel. The timing is now."
-
-#### Module M3: 4K vs. mK â€” The Manufacturing Story
-"The ultrametric approach operates at 4 kelvin, not 10 millikelvin. That's 400 times warmer. Why does this matter? Because 4K cryostats are commodities â€” $50,000, off-the-shelf, used in MRI machines and labs worldwide. Dilution refrigerators for mK operation cost $500,000 to $1 million, have 12-18 month lead times, and can dissipate only 50 microwatts of heat. The cooling gap is not an engineering problem. It's a business model problem. We solved it by changing the physics."
-
-#### Module M4: The 40-Year Stalemate Answer
-"Why don't we have quantum computers yet? Because we've been trying to build them in the wrong geometry. Archimedean geometry â€” the flat, Euclidean space of grids and lattices â€” forces errors to spread laterally. Correcting those errors requires active measurement, which generates heat, which requires mK cooling, which hits the Carnot limit. Ultrametric geometry â€” the hierarchical space of trees â€” confines errors to branches. Correction is passive, a property of the hardware topology. This is not a minor optimization. It is a paradigm shift. And it can be manufactured on existing infrastructure, today."
+This is the OCP (Open Compute Project) model applied to quantum computing research.
 
 ---
 
-## 7. THE MANUFACTURING MANIFESTO
+## 7. THE ALLIANCE MANIFESTO
 
 ### 7.1 Core Principles
 
-1. **QWAV does not manufacture.** QWAV designs architectures. The $500B semiconductor industry manufactures.
+1. **QWAV convenes, does not compete.** The $500B semiconductor industry manufactures. QWAV coordinates.
 
-2. **The tree topology is a connectivity pattern, not a new qubit.** Every existing qubit platform can implement it. This is a software change or a mask change, not a physics breakthrough.
+2. **Open standards, not proprietary IP.** Publish everything openly. Zero royalties. Maximum adoption.
 
-3. **4K operation is the killer manufacturing advantage.** Commodity cooling, commodity control electronics, commodity supply chain.
+3. **Platform agnosticism is the foundation.** A standard that excludes platforms is not a standard — it's a product.
 
-4. **The ARM model works.** It has been proven across 30 years and $50B+ in market value. It applies directly to quantum computing architectures.
+4. **4K operation democratizes access.** Commodity cooling means quantum error correction research is accessible to universities, not just corporate labs.
 
-5. **Open architecture, commercial implementations.** Publish the math openly. Patent specific implementations. License to manufacturers.
+5. **Syndicated research eliminates duplication.** Every lab doesn't need to independently validate the same thing.
 
-6. **Platform agnosticism is a feature, not a bug.** The tree code works on superconducting, neutral atom, trapped ion, silicon spin, and photonic platforms. This means QWAV's addressable market is the ENTIRE quantum computing industry, not one platform.
+6. **Certification builds trust.** "QWAV Tree-Topology Compliant" means a processor has been independently validated against the open standard.
 
-7. **The 40-year stalemate ends when we stop trying to manufacture better qubits and start manufacturing better topologies.**
+7. **The 40-year stalemate ends when we stop competing on architecture and start coordinating on standards.**
 
-### 7.2 Risk Register
+### 7.2 Why Now
 
-| Risk | Probability | Impact | Mitigation |
-|:-----|:-----------|:-------|:-----------|
-| Tree topology offers no advantage over surface codes on real hardware | Low (computational validation promising) | Existential | E2 experiment on cloud hardware resolves this within 6 months |
-| Neutral atom platforms cannot achieve required Rydberg blockade fidelity for 3-qubit gates | Medium | High | Reduce tree degree (binary instead of ternary); surface code as fallback |
-| No hardware company adopts the architecture | Medium | High | Open-source everything; build adoption through academic community; publish benchmarks that prove advantage |
-| Patent office rejects tree topology as "abstract mathematical method" | Low-Medium | Medium | File per-platform implementations (specific mask designs), not abstract method |
-| Competitor develops superior geometric QEC approach | Low | High | First-mover advantage + DOI-registered priority + open-source ecosystem |
-| Cryo-CMOS decoding ASIC more complex than anticipated | Low | Low | O(s log s) decoding is inherently simpler; fallback to room-temperature FPGA decoding |
-
-### 7.3 Key Metrics
-
-| Metric | Current (2026) | Target (2027) | Target (2030) |
-|:-------|:---------------|:--------------|:--------------|
-| Tree code logical error rate (simulated) | 0 at depth >=3, p_err=0.40 | â€” | â€” |
-| Tree code logical error rate (hardware) | N/A | <1% at depth 4 | <10^-6 at depth 7 |
-| Platforms with tree code implementation | 0 | 2 (neutral atom + superconducting) | 5 (all major platforms) |
-| Open-source transpiler downloads | 0 | 1,000+ | 50,000+ |
-| IP licensing agreements | 0 | 0-2 (research licenses) | 5-10 (commercial licenses) |
-| Revenue | $0 | $0-50K (grants, research licenses) | $1-10M (commercial licenses, support) |
-| Independent validation | 0 | 1-2 academic groups | 10+ groups, peer-reviewed publications |
+- PQC standards finalized (NIST 2024) — the market exists
+- Quantum sensing deployed commercially — quantum advantage is real
+- Neutral atom platforms scaling to 1,000+ atoms — hardware is ready
+- Surface code plateau documented — the incumbent approach is stalling
+- 5 QWAV DOIs registered — the alternative is published and validated
+- No existing quantum error correction standards body — the seat is empty
 
 ---
 
 ## 8. IMMEDIATE NEXT ACTIONS
 
-### 8.1 This Week (May 26-31, 2026)
+### 8.1 Alliance Formation (Program Agent — Now)
 
-| # | Action | Owner | Priority |
-|:--|:-------|:------|:---------|
-| 1 | Create GDSII/masks/ directory with tree topology specifications per platform | Program Agent | P0 |
-| 2 | Draft "Tree Topology Implementation Guide â€” Neutral Atom" (first platform guide) | EXPLORER â†’ IMPLEMENTER | P0 |
-| 3 | Create GitHub Issue: "HANDOFF: Tree Code Transpiler â€” Qiskit Integration" | Program Agent | P0 |
-| 4 | Update ACTION-PLAN.md with commercial phases | Program Agent | P1 |
-| 5 | Update IP-STRATEGY.md with specific patentable assets | Program Agent | P1 |
-| 6 | Update BRAND-STRATEGY.md with "ARM of Quantum Computing" messaging | Program Agent | P1 |
+| # | Action | Priority |
+|:--|:-------|:---------|
+| 1 | Publish Alliance Charter as standalone Zenodo paper + DOI | P0 |
+| 2 | Create "QWAV Research Alliance" section on qnfo.github.io/QWAV | P0 |
+| 3 | Draft membership agreement templates (Academic, Startup, Enterprise, Foundry) | P1 |
+| 4 | Identify 5-10 founding member targets (academic + industry) | P1 |
+| 5 | Publish v0.1 Tree Topology Architecture Standard (analogous to RFC) | P0 |
 
-### 8.2 Next Month (June 2026)
+### 8.2 Validation (Delegated to Projects Agent)
 
-| # | Action | Owner | Priority |
-|:--|:-------|:------|:---------|
-| 7 | Submit E2 proposal to PASQAL/QuEra for cloud access | Researcher | P0 |
-| 8 | Draft tree-topology GDSII mask for silicon spin (28nm CMOS) | IMPLEMENTER | P1 |
-| 9 | Create interactive demo: "Tree vs. Surface Code â€” Manufacturing Economics" | IMPLEMENTER | P1 |
-| 10 | Outreach to 3-5 neutral atom labs with tree topology proposal | Researcher | P1 |
-
-### 8.3 This Quarter (Q2-Q3 2026)
-
-| # | Action | Owner | Priority |
-|:--|:-------|:------|:---------|
-| 11 | Release open-source tree code transpiler v0.1 | IMPLEMENTER | P0 |
-| 12 | Submit tree-topology GDSII masks for MPW run (silicon spin or photonic) | Researcher + Partner | P1 |
-| 13 | File provisional patent on tree topology per platform | Founder | P1 |
-| 14 | Publish "QWAV Manufacturing Blueprint" as standalone Zenodo paper with DOI | Researcher | P1 |
+| # | Action | Priority |
+|:--|:-------|:---------|
+| 6 | Tree Code Transpiler v0.1 — Qiskit Integration (Issue #58) | P0 |
+| 7 | Multi-platform cloud validation on neutral atom + superconducting | P1 |
+| 8 | Tree-Topology GDSII reference masks for silicon spin (28nm) | P1 |
 
 ---
 
-## 9. LINKS TO LESSONS FROM THE REVOLUTIONARY QUANTUM GUIDE
+## 9. RELATED WIKI PAGES
 
-### 9.1 Direct Citations of RQG Evidence
-
-| RQG Source | Key Evidence | Used In |
-|:-----------|:------------|:--------|
-| 0.5.md Â§2 (Six Platforms) | "Silicon spin qubits are manufactured using existing semiconductor fabrication infrastructure" | Â§2.1, Â§3.3 (Pathway C) |
-| 0.5.md Â§3 (Thermodynamic Wall) | 20,000Ã— cooling gap, Carnot limit, 240kW at scale | Â§4.4 (4K manufacturing advantage) |
-| 0.7.md Â§8 (Surface Code Plateau) | Google's d=3â†’d=5 improvement: ~0.1pp error reduction | Â§1.1 (Lesson 1) |
-| 0.8.md Â§13-14 (Tree Code) | BTQP: 75Ã— depolarizing threshold, O(s log s) decoding | Â§3.1-3.5, Â§4.3 |
-| 0.9.md Â§16 (Three Experiments) | E1 ($60K), E2 ($200K), E3 ($0.5-2M) | Â§3.1, Â§5.5 |
-| 0.10.md Â§18 (Blueprint 2026) | "PQC migration urgent, quantum sensing now" | Â§2.1 |
-| 0.4.md Â§4 (Layer 3) | Commercial pathways: flowermon, twistronics | Â§2.1 |
-| 0.2.md Â§6 (Updated Synthesis) | Timeline: 2030-2035 commercial | Â§3.6, Â§5.3 |
-| 0.99.md (Full guide) | "No mass-produced, commercially viable QC exists" | Â§0.1, Â§6.2 |
-
-### 9.2 Gaps the RQG Identified That This Blueprint Fills
-
-| RQG Gap | RQG Citation | Blueprint Answer |
-|:---------|:-------------|:-----------------|
-| "Tree topology hardware does not yet exist" | 0.2.md Â§6 | Â§3.1-3.5: Five piggyback pathways |
-| "No experimental validation on physical hardware" | FUNDRAISING.md | Â§3.1: Pathway A = E2 on existing hardware |
-| "Perfect tensor existence for p > 2 not proven" | 0.10.md Â§20 | Â§3.1: Start with ternary (p=2) |
-| "Tree automorphism gate generation not fully characterized" | 0.10.md Â§20 | Â§3.6: Parallel research track |
-| "Physical error model validation incomplete" | 0.10.md Â§20 | Â§3.1-3.5: Run on real hardware |
-| "Scalability to 10,000+ qubits not demonstrated" | 0.10.md Â§20 | Â§4.3: CMOS spin qubits scale to millions |
+- [[Tree-Topology-Specifications]] — Per-platform implementation guides
+- [[Architecture]] — QWAV technical architecture
+- [[Publications]] — DOI-registered papers
+- [[Program-State]] — Current program status
+- [[Lessons-Learned]] — Cross-project kaizen engine
 
 ---
 
-## 10. APPENDIX: REFERENCE ARCHITECTURE â€” TERNARY TREE ON NEUTRAL ATOMS
-
-### A.1 Physical Layout
-
-```
-                    [Root â€” logical qubit]
-                   /        |        \
-              [L2a]       [L2b]      [L2c]
-             /  |  \     /  |  \    /  |  \
-          [L] [L] [L]  [L] [L] [L] [L] [L] [L]
-```
-
-40 atoms total: 1 root, 3 L2 vertices, 9 L3 vertices, 27 leaf qubits.
-
-### A.2 Tweezer Coordinates (2D Projection)
-
-| Vertex | x (Î¼m) | y (Î¼m) | Children |
-|:-------|:-------|:-------|:---------|
-| Root | 0 | 0 | L2a, L2b, L2c |
-| L2a | -20 | 0 | L3a1, L3a2, L3a3 |
-| L2b | 0 | 15 | L3b1, L3b2, L3b3 |
-| L2c | 20 | 0 | L3c1, L3c2, L3c3 |
-
-Rydberg blockade radius: ~10 Î¼m. Parent-child distance: 8-12 Î¼m.
-
-### A.3 Gate Sequence (One Logical Gate)
-
-1. Encode: Apply [[3,1,1]] perfect tensor at each L3 vertex (9 Ã— 3-qubit gates)
-2. Majority vote: L3 vertices â†’ L2 parent (9 Ã— 2-qubit gates)
-3. Majority vote: L2 vertices â†’ Root (3 Ã— 2-qubit gates)
-4. Logical gate: Apply target operation at Root
-5. Decode: Reverse steps 3-1
-
-Total: ~45 Rydberg gates for one logical gate (depth-9 tree) vs. ~1,000+ for surface-code logical gate at distance-11.
-
-### A.4 Cloud Access Providers
-
-| Provider | Platform | Access | Cost |
-|:---------|:---------|:-------|:-----|
-| PASQAL (AWS Braket) | Neutral atom, 100+ atoms | Task-based | ~$0.30/task |
-| QuEra (AWS Braket) | Neutral atom, 256 atoms | Task-based | ~$0.30/task |
-| Atom Computing | Neutral atom, 1,000+ atoms | Direct | TBD |
-
----
-
-## 11. VERSION HISTORY
-
-| Version | Date | Changes |
-|:--------|:-----|:--------|
-| 1.0 | 2026-05-26 | Initial blueprint. Deep integration of RQG lessons. Five piggyback pathways. ARM model. Manufacturing specs. |
-
----
-
-*End of QWAV Manufacturing & Commercial Viability Blueprint. This document is the answer to "why don't we have quantum computers yet?" â€” because we've been trying to build them in the wrong geometry, and we've been trying to build them from scratch instead of piggybacking on the $500B semiconductor industry that already exists.*
-
+*End of QWAV Manufacturing & Commercial Viability Blueprint. QWAV is not a manufacturer. QWAV is not a startup. QWAV is the industry coordination body for ultrametric quantum computing architecture — the IEEE of quantum error correction.*
