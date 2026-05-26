@@ -1,8 +1,8 @@
 ﻿# QWAV Manufacturing & Commercial Viability Blueprint
 
-## The Industry Association Model — Standards, Syndicated Research & Certification for Ultrametric Quantum Computing
+## THE INITIATIVE — Standards, Syndicated Research & Certification for Ultrametric Quantum Computing
 
-> **Status:** Canonical Wiki page | **Updated:** 2026-05-26 (Industry Association reframe)
+> **Status:** Canonical Wiki page | **Updated:** 2026-05-26 (open architecture initiative reframe)
 > **Thesis:** The 40+ year quantum computing stalemate is a coordination failure, not just a physics problem. QWAV solves it not by competing with manufacturers but by convening them — setting open architecture standards, syndicating research, and certifying compliant implementations.
 
 ---
@@ -19,7 +19,7 @@ The Revolutionary Beginner's Guide (`QNFO/revolutionary-quantum-guide`, May 2026
 
 ### 0.2 The Thesis
 
-**QWAV is a nascent industry association — not a manufacturer, not an IP licensor, not a competitor to quantum hardware companies.** QWAV is positioning itself as the frontrunner — the first-mover with 5 DOI-registered publications establishing priority in ultrametric quantum computing architecture — and the industry coordination body for the field, analogous to:
+**QWAV is a solo research initiative — not a manufacturer, not an IP licensor, not a competitor to quantum hardware companies.** QWAV is positioning itself as the frontrunner — the first-mover with 5 DOI-registered publications establishing priority in ultrametric quantum computing architecture — and the industry coordination body for the field, analogous to:
 
 | Standards Body | Domain | QWAV Analogy |
 |:---------------|:-------|:-------------|
@@ -84,13 +84,13 @@ The tree topology works on all platforms. This is not a coincidence — it's a *
 
 ---
 
-## 3. THE Industry Association MODEL
+## 3. THE INITIATIVE
 
 ### 3.1 Association Structure
 
 ```
 +-----------------------------------------------------+
-¦           QWAV Industry Association                     ¦
+¦           QWAV open architecture initiative                     ¦
 ¦  +----------+  +----------+  +------------------+   ¦
 ¦  ¦ Standards ¦  ¦ Syndicated¦  ¦  Certification   ¦   ¦
 ¦  ¦  Body     ¦  ¦ Research  ¦  ¦  Program          ¦   ¦
@@ -123,7 +123,7 @@ The tree topology works on all platforms. This is not a coincidence — it's a *
 | Grants (NSF, DOE, EU Quantum Flagship) | $100-500K | Public funding for open standards work |
 | **Total (Year 3-5 target)** | **$1.2-7.3M** | Self-sustaining at ~15-20 members |
 
-This is not a licensing revenue model. This is a coordination revenue model — typical for every standards body and industry ASSOCIATION in existence.
+This is not a licensing revenue model. This is a coordination revenue model — typical for every standards body and open architecture initiative in existence.
 
 ### 3.4 IP Policy: Open Standards, Zero Royalties: Open Standards, Zero Royalties
 
@@ -157,7 +157,7 @@ LAYER 3: APPLICATION — Quantum algorithms, cloud access
   QWAV: Certification mark + transpiler compatibility standard
 
 LAYER 2: ARCHITECTURE — Tree topology, error correction (QWAV LAYER)
-  Defined by: QWAV Industry Association (open standard)
+  Defined by: QWAV open architecture initiative (open standard)
   QWAV: Reference architecture, validation protocol, certification
 
 LAYER 1: FABRICATION — Qubits, cryogenics, control
@@ -277,7 +277,7 @@ This is the OCP (Open Compute Project) model applied to quantum computing resear
 | # | Action | Priority |
 |:--|:-------|:---------|
 | 1 | Publish ASSOCIATION Charter as standalone Zenodo paper + DOI | P0 |
-| 2 | Create "QWAV Industry Association" section on qnfo.github.io/QWAV | P0 |
+| 2 | Create "QWAV open architecture initiative" section on qnfo.github.io/QWAV | P0 |
 | 3 | Draft membership agreement templates (Academic, Startup, Enterprise, Foundry) | P1 |
 | 4 | Identify 5-10 founding member targets (academic + industry) | P1 |
 | 5 | Publish v0.1 Tree Topology Architecture Standard (analogous to RFC) | P0 |
@@ -302,7 +302,8 @@ This is the OCP (Open Compute Project) model applied to quantum computing resear
 
 ---
 
-*End of QWAV Manufacturing & Commercial Viability Blueprint. QWAV is not a manufacturer. QWAV is not a startup. QWAV is a nascent industry association for ultrametric quantum computing architecture. The incumbents have had 40+ years and billions in funding, yet no commercially useful quantum computation has ever been performed. The money has chased hype, press releases, and IPOs — not real innovation. QWAV is small. But the space is ripe for disruption.*
+*End of QWAV Manufacturing & Commercial Viability Blueprint. QWAV is not a manufacturer. QWAV is not a startup. QWAV is a solo research initiative for ultrametric quantum computing architecture. The incumbents have had 40+ years and billions in funding, yet no commercially useful quantum computation has ever been performed. The money has chased hype, press releases, and IPOs — not real innovation. QWAV is small. But the space is ripe for disruption.*
+
 
 
 
