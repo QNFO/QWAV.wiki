@@ -19,7 +19,7 @@ The Revolutionary Beginner's Guide (`QNFO/revolutionary-quantum-guide`, May 2026
 
 ### 0.2 The Thesis
 
-**QWAV is a solo research initiative — not a manufacturer, not an IP licensor, not a competitor to quantum hardware companies.** QWAV is positioning itself as the first-mover — the first-mover with 5 DOI-registered publications establishing priority in ultrametric quantum computing architecture — and the industry coordination body for the field, analogous to:
+**QWAV is a solo research initiative — not a manufacturer, not an IP licensor, not a competitor to quantum hardware companies.** QWAV is positioning itself as the first-mover — with 5 DOI-registered publications establishing priority in ultrametric quantum computing architecture — and the industry coordination body for the field, analogous to:
 
 | Standards Body | Domain | QWAV Analogy |
 |:---------------|:-------|:-------------|
@@ -303,6 +303,7 @@ This is the OCP (Open Compute Project) model applied to quantum computing resear
 ---
 
 *End of QWAV Manufacturing & Commercial Viability Blueprint. QWAV is not a manufacturer. QWAV is not a startup. QWAV is a solo research initiative for ultrametric quantum computing architecture. The incumbents have had 40+ years and billions in funding, yet no commercially useful quantum computation has ever been performed. The money has chased hype, press releases, and IPOs — not real innovation. QWAV is small. The approach is different.*
+
 
 
 
