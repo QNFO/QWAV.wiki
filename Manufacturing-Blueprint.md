@@ -79,7 +79,7 @@ The tree topology works on all platforms. This is not a coincidence — it's a *
 
 - **No manufacturer is excluded.** Everyone can implement the standard on their existing platform.
 - **Cross-platform validation.** Members share benchmark data across platforms, accelerating the whole field.
-- **Interoperability.** A QWAV-certified tree-encoded circuit runs identically whether the backend is superconducting, neutral atom, or trapped ion. This is the quantum equivalent of TCP/IP — any compliant implementation interoperates.
+- **Interoperability.** A QWAV-compatible tree-encoded circuit runs identically whether the backend is superconducting, neutral atom, or trapped ion. This is the quantum equivalent of TCP/IP — any compliant implementation interoperates.
 - **Foundry-neutral.** The CMOS GDSII reference mask works at TSMC, GlobalFoundries, or IMEC.
 
 ---
@@ -206,7 +206,7 @@ The QWAV ASSOCIATION offers:
 1. **Shared validation infrastructure** — one test suite, run by all members, benchmarking all platforms against a common standard
 2. **Reduced R&D spend** — syndicated research means each member pays 1/N of the cost
 3. **Faster time to standard** — coordination accelerates the whole field; the first architecture to standardize wins the market
-4. **Interoperability** — a QWAV-certified quantum processor is compatible with any QWAV-compliant software stack, expanding the addressable market for every manufacturer
+4. **Interoperability** — a QWAV-compatible quantum processor is compatible with any QWAV-compliant software stack, expanding the addressable market for every manufacturer
 5. **Influence** — enterprise and foundry members vote on standards; they shape the direction, they don't just adopt it
 
 ### 5.4 The Analogy: Why IEEE Won, Not the Proprietary Alternatives
@@ -303,6 +303,7 @@ This is the OCP (Open Compute Project) model applied to quantum computing resear
 ---
 
 *End of QWAV Manufacturing & Commercial Viability Blueprint. QWAV is not a manufacturer. QWAV is not a startup. QWAV is a solo research initiative for ultrametric quantum computing architecture. The incumbents have had 40+ years and billions in funding, yet no commercially useful quantum computation has ever been performed. The money has chased hype, press releases, and IPOs — not real innovation. QWAV is small. The approach is different.*
+
 
 
 
