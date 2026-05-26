@@ -90,7 +90,7 @@ The tree topology works on all platforms. This is not a coincidence — it's a *
 
 ```
 ┌─────────────────────────────────────────────────────┐
-│           QWAV Industry Association (501c3)              │
+│           QWAV Industry Association                     │
 │  ┌──────────┐  ┌──────────┐  ┌──────────────────┐   │
 │  │ Standards │  │ Syndicated│  │  Certification   │   │
 │  │  Body     │  │ Research  │  │  Program          │   │
@@ -193,7 +193,7 @@ LAYER 1: FABRICATION — Qubits, cryogenics, control
 - ✅ Convene the industry around open architecture standards
 - ✅ Coordinate syndicated research across member labs
 - ✅ Certify compliant implementations
-- ✅ Publish reference architectures as public goods (501c3 mission)
+- ✅ Publish reference architectures as public goods
 - ✅ Democratize quantum error correction research via 4K operation standards
 
 ### 5.3 Why Manufacturers Join (Not Compete)
@@ -302,5 +302,6 @@ This is the OCP (Open Compute Project) model applied to quantum computing resear
 
 ---
 
-*End of QWAV Manufacturing & Commercial Viability Blueprint. QWAV is not a manufacturer. QWAV is not a startup. QWAV is the Industry Association for ultrametric quantum computing architecture — the IEEE/SEMI of quantum error correction.*
+*End of QWAV Manufacturing & Commercial Viability Blueprint. QWAV is not a manufacturer. QWAV is not a startup. QWAV is a nascent industry association for ultrametric quantum computing architecture. The incumbents have had 40+ years and billions in funding, yet no commercially useful quantum computation has ever been performed. The money has chased hype, press releases, and IPOs — not real innovation. QWAV is small. But the space is ripe for disruption.*
+
 
